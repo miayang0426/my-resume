@@ -10,8 +10,8 @@ body {
   font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
   color: #6b4a5e;
   line-height: 1.8;
-  /* 粉色底 + 白色點點 */
-  background-color: #ffd9ea;
+  /* 藍色底 + 白色點點 */
+    background-color: #c9e8ff;
   background-image:
     radial-gradient(#ffffff 20%, transparent 22%),
     radial-gradient(#ffffff 20%, transparent 22%);
