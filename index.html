@@ -156,6 +156,26 @@
       star.style.setProperty('--s', 0.5 + Math.random());
       box.appendChild(star);
     }
+        // 滑鼠閃光拖尾
+    const sparkles = ['✨', '💖', '⭐', '💫', '🌸'];
+    let lastTime = 0;
+    document.addEventListener('mousemove', (e) => {
+      const now = Date.now();
+      if (now - lastTime < 40) return;   // 每 0.04 秒最多產生一顆，避免太多
+      lastTime = now;
+
+      const s = document.createElement('span');
+      s.className = 'cursor-sparkle';
+      s.textContent = sparkles[Math.floor(Math.random() * sparkles.length)];
+      s.style.left = e.clientX + 'px';
+      s.style.top = e.clientY + 'px';
+      s.style.fontSize = (10 + Math.random() * 12) + 'px';
+      s.style.setProperty('--dx', (Math.random() * 40 - 20) + 'px');
+      s.style.setProperty('--dy', (Math.random() * 30 + 10) + 'px');
+      document.body.appendChild(s);
+      setTimeout(() => s.remove(), 900);   // 動畫結束後刪掉
+    });
   </script>
+  
 </body>
 </html>

@@ -283,3 +283,21 @@ footer {
 .size-l { font-size: 1.4rem; }
 .size-m { font-size: 1.1rem; }
 .size-s { font-size: .9rem; }
+/* ===== 滑鼠閃光拖尾 ===== */
+.cursor-sparkle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  animation: sparkle-fade .9s ease-out forwards;
+}
+@keyframes sparkle-fade {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(.3) rotate(180deg);
+  }
+}
