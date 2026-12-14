@@ -254,31 +254,3 @@ footer {
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .gallery img { height: 140px; }
 }
-/* ===== 技能進度條（A 版） ===== */
-.skill-bars { max-width: 640px; margin: 0 auto; }
-.skill { margin-bottom: 18px; }
-.skill-name {
-  display: flex;
-  justify-content: space-between;
-  font-weight: bold;
-  color: #d94f93;
-  margin-bottom: 6px;
-}
-.bar {
-  height: 18px;
-  background: #ffe4f0;
-  border-radius: 20px;
-  overflow: hidden;
-  border: 2px solid #ffc4de;
-}
-.fill {
-  height: 100%;
-  width: var(--w);
-  border-radius: 20px;
-  background: linear-gradient(90deg, #ffb6d9, #ff6fb0);
-  animation: grow 1.5s ease-out;
-}
-@keyframes grow {
-  from { width: 0; }
-  to   { width: var(--w); }
-}
