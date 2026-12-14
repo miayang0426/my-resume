@@ -3,19 +3,113 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>我的個人簡歷</title>
+  <title>楊鈞婷｜個人簡歷</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a href="#about">關於我</a>
-    <a href="#skills">技能</a>
-    <a href="#experience">經歷</a>
-    <a href="#projects">作品集</a>
+  <!-- 背景閃亮亮星星 -->
+  <div class="sparkles">
+    <span>✨</span><span>💖</span><span>⭐</span>
+    <span>✨</span><span>🌸</span><span>💫</span>
+  </div>
+
+  <nav class="navbar">
+    <a href="#about" class="logo">✨ Mia's Room</a>
+    <div class="nav-links">
+      <a href="#about">關於我</a>
+      <a href="#skills">技能</a>
+      <a href="#experience">經歷</a>
+      <a href="#projects">作品集</a>
+      <a href="#contact">聯絡我</a>
+    </div>
   </nav>
 
-  <section id="about"><h1>楊鈞婷</h1></section>
-  <section id="skills"><h2>技能</h2></section>
-  <section id="experience"><h2>經歷</h2></section>
-  <section id="projects"><h2>作品集</h2></section>
+  <header id="about" class="hero">
+    <div class="avatar">🐶</div>
+    <h1>楊鈞婷</h1>
+    <p class="subtitle">輔仁大學 大一 ｜  🎀</p>
+    <p class="intro">
+      嗨！我是鈞婷，今年 18 歲，是個看到小動物和可愛東西就會走不動的人。
+      家裡有一隻 14 歲的柴犬寶貝和一隻慢吞吞的烏龜，牠們是我最好的朋友。
+      平常喜歡窩在家裡睡飽飽、追劇充電跟放空；出門時最愛帶著我的娃娃去跑咖，
+      幫它在可愛的咖啡廳裡拍美美的照片😆☕📸
+      未來有興趣希望能修讀日文輔系或雙主修，配合自己喜歡看動漫的興趣！！也更好地增加自己未來的技能 🌸
+    </p>
+  </header>
+
+  <section id="skills">
+    <h2>💖 我的技能</h2>
+    <p class="placeholder">技能區製作中，敬請期待 ✨</p>
+  </section>
+
+  <section id="experience">
+    <h2>🌷 經歷時間軸</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="time">國中</span>
+        <h3>融合班成員</h3>
+        <p>就讀融合班，與特殊生一起學習與生活。班級以培養包容心、給予特殊生安全的學習環境為目標，讓我學會尊重差異，也更懂得換位思考。</p>
+      </div>
+      <div class="timeline-item">
+        <span class="time">高中</span>
+        <h3>副班長 ＆ 學藝股長</h3>
+        <p>協助班級事務與活動，練習溝通協調與細心做完每一件事。</p>
+      </div>
+      <div class="timeline-item">
+        <span class="time">高中</span>
+        <h3>滑板社</h3>
+        <p>加入滑板社並擔任攝影幹部，接觸了滑板文化，也認識了一群不同領域的朋友。</p>
+      </div>
+      <div class="timeline-item">
+        <span class="time">大一</span>
+        <h3>輔仁大學 愛狗社</h3>
+        <p>加入愛狗社，和一群同樣喜歡狗狗的夥伴一起參與活動。</p>
+      </div>
+      <div class="timeline-item">
+        <span class="time">未來</span>
+        <h3>日文輔系 / 雙主修</h3>
+        <p>希望在大二或大三開始修讀日文，學好一門新的語言。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>🎨 作品集</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">💻</div>
+        <h3>個人簡歷網站</h3>
+        <p>使用 HTML、CSS 製作的個人簡歷網站，並透過 Git / GitHub 管理版本與部署。</p>
+        <p class="role">角色：網站設計與製作</p>
+        <a href="https://github.com/miayang0426/my-resume" target="_blank">查看原始碼 →</a>
+      </div>
+      <div class="card">
+        <div class="card-photos">
+          <img src="images/shiba.jpg" alt="我家的柴犬" class="card-img">
+          <img src="images/turtle.jpg" alt="我家的烏龜" class="card-img">
+        </div>
+        <h3>柴犬與烏龜的日常</h3>
+        <p>記錄家裡的柴柴和烏龜的可愛日常，每一張都是珍藏的回憶。</p>
+        <p class="role">角色：個人創作（攝影）</p>
+      </div>
+      <div class="card">
+        <img src="images/doll.jpg" alt="娃娃跑咖照片" class="card-img">
+        <h3>娃娃跑咖日記</h3>
+        <p>帶著我的娃娃去各種可愛咖啡廳，為它拍下每一次的小旅行。</p>
+        <p class="role">角色：個人創作（攝影）</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>💌 聯絡我</h2>
+    <p>📧 <a href="mailto:Miayang0426@gmail.com">Miayang0426@gmail.com</a></p>
+    <p>🏫 <a href="mailto:415570169@cloud.fju.edu.tw">415570169@cloud.fju.edu.tw</a></p>
+    <p>🐙 <a href="https://github.com/miayang0426" target="_blank">GitHub：miayang0426</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 楊鈞婷 ・ Made with 💖 🐶 🐢</p>
+  </footer>
 </body>
 </html>
