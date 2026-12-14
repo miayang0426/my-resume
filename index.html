@@ -7,12 +7,10 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- 背景閃亮亮星星 -->
-  <div class="sparkles">
-    <span>✨</span><span>💖</span><span>⭐</span>
-    <span>✨</span><span>🌸</span><span>💫</span>
-  </div>
+  <!-- 背景像素星星（由最下面的程式產生） -->
+  <div id="pixel-stars"></div>
 
+  <!-- 導覽列 -->
   <nav class="navbar">
     <a href="#about" class="logo">✨ Mia's Room</a>
     <div class="nav-links">
@@ -20,29 +18,38 @@
       <a href="#skills">技能</a>
       <a href="#experience">經歷</a>
       <a href="#projects">作品集</a>
+      <a href="#gallery">收藏</a>
       <a href="#contact">聯絡我</a>
     </div>
   </nav>
 
+  <!-- 關於我 -->
   <header id="about" class="hero">
-    <div class="avatar">🐶</div>
+    <div class="avatar-wrap">
+      <span class="avatar-emoji">🐶</span>
+      <img src="images/avatar.jpg" alt="我的頭像" class="avatar" onerror="this.style.display='none'">
+    </div>
     <h1>楊鈞婷</h1>
-    <p class="subtitle">輔仁大學 大一 ｜  🎀</p>
+    <p class="subtitle">輔仁大學 大一 ｜ 💤 🎀 🧸</p>
     <p class="intro">
-      嗨！我是鈞婷，今年 18 歲，是個看到小動物和可愛東西就會走不動的人。
-      家裡有一隻 14 歲的柴犬寶貝和一隻慢吞吞的烏龜，牠們是我最好的朋友。
-      平常喜歡窩在家裡睡飽飽、追劇充電跟放空；出門時最愛帶著我的娃娃去跑咖，
-      幫它在可愛的咖啡廳裡拍美美的照片😆☕📸
-      未來有興趣希望能修讀日文輔系或雙主修，配合自己喜歡看動漫的興趣！！也更好地增加自己未來的技能 🌸
+      哈囉呀！我是Mia，今年 18 歲，是個看到小動物和可愛東西就會走不動的人。
+      家裡有一隻 14 歲的柴犬寶寶和一隻慢吞吞的烏龜，牠們是我最好的朋友。
+      平常喜歡窩在家裡睡覺、追劇充電；假日出門時最愛帶我的娃娃去跑咖，
+      幫它在可愛的咖啡廳裡拍美美的照片✨☕📸
+      未來希望能修讀日文，配合自己的興趣也讓自己的未來有更多選擇 🌸
     </p>
   </header>
 
+  <!-- 技能（之後做 A/B 測試） -->
   <section id="skills">
+    <img src="images/deco1.png" alt="" class="deco" onerror="this.style.display='none'">
     <h2>💖 我的技能</h2>
     <p class="placeholder">技能區製作中，敬請期待 ✨</p>
   </section>
 
+  <!-- 經歷時間軸 -->
   <section id="experience">
+    <img src="images/deco2.png" alt="" class="deco" onerror="this.style.display='none'">
     <h2>🌷 經歷時間軸</h2>
     <div class="timeline">
       <div class="timeline-item">
@@ -53,7 +60,7 @@
       <div class="timeline-item">
         <span class="time">高中</span>
         <h3>副班長 ＆ 學藝股長</h3>
-        <p>協助班級事務與活動，練習溝通協調與細心做完每一件事。</p>
+        <p>協助班級事務與活動，練習溝通協調、細心做好每一件事。</p>
       </div>
       <div class="timeline-item">
         <span class="time">高中</span>
@@ -68,12 +75,14 @@
       <div class="timeline-item">
         <span class="time">未來</span>
         <h3>日文輔系 / 雙主修</h3>
-        <p>希望在大二或大三開始修讀日文，學好一門新的語言。</p>
+        <p>希望在大一下或大二開始修讀日文，學好一門新的語言。</p>
       </div>
     </div>
   </section>
 
+  <!-- 作品集 -->
   <section id="projects">
+    <img src="images/deco3.png" alt="" class="deco" onerror="this.style.display='none'">
     <h2>🎨 作品集</h2>
     <div class="cards">
       <div class="card">
@@ -85,15 +94,15 @@
       </div>
       <div class="card">
         <div class="card-photos">
-          <img src="images/shiba.jpg" alt="我家的柴犬" class="card-img">
-          <img src="images/turtle.jpg" alt="我家的烏龜" class="card-img">
+          <img src="images/shiba.jpg" alt="我家的柴犬" class="card-img" onerror="this.style.display='none'">
+          <img src="images/turtle.jpg" alt="我家的烏龜" class="card-img" onerror="this.style.display='none'">
         </div>
         <h3>柴犬與烏龜的日常</h3>
-        <p>記錄家裡的柴柴和烏龜的可愛日常，每一張都是珍藏的回憶。</p>
+        <p>記錄家裡 14 歲柴犬和烏龜的可愛日常，每一張都是最珍貴的回憶！！！💕</p>
         <p class="role">角色：個人創作（攝影）</p>
       </div>
       <div class="card">
-        <img src="images/doll.jpg" alt="娃娃跑咖照片" class="card-img">
+        <img src="images/doll.jpg" alt="娃娃跑咖照片" class="card-img" onerror="this.style.display='none'">
         <h3>娃娃跑咖日記</h3>
         <p>帶著我的娃娃去各種可愛咖啡廳，為它拍下每一次的小旅行。</p>
         <p class="role">角色：個人創作（攝影）</p>
@@ -101,6 +110,20 @@
     </div>
   </section>
 
+  <!-- 照片牆 -->
+  <section id="gallery">
+    <h2>📸 我的可愛收藏</h2>
+    <div class="gallery">
+      <img src="images/photo1.jpg" alt="" onerror="this.style.display='none'">
+      <img src="images/photo2.jpg" alt="" onerror="this.style.display='none'">
+      <img src="images/photo3.jpg" alt="" onerror="this.style.display='none'">
+      <img src="images/photo4.jpg" alt="" onerror="this.style.display='none'">
+      <img src="images/photo5.jpg" alt="" onerror="this.style.display='none'">
+      <img src="images/photo6.jpg" alt="" onerror="this.style.display='none'">
+    </div>
+  </section>
+
+  <!-- 聯絡我 -->
   <section id="contact">
     <h2>💌 聯絡我</h2>
     <p>📧 <a href="mailto:Miayang0426@gmail.com">Miayang0426@gmail.com</a></p>
@@ -111,5 +134,19 @@
   <footer>
     <p>© 2026 楊鈞婷 ・ Made with 💖 🐶 🐢</p>
   </footer>
+
+  <script>
+    // 隨機產生 80 顆像素星星（想要更多就把 80 改大）
+    const box = document.getElementById('pixel-stars');
+    for (let i = 0; i < 80; i++) {
+      const star = document.createElement('span');
+      star.className = 'pixel-star';
+      star.style.left = Math.random() * 100 + 'vw';
+      star.style.top = Math.random() * 100 + 'vh';
+      star.style.animationDelay = Math.random() * 3 + 's';
+      star.style.setProperty('--s', 0.5 + Math.random());
+      box.appendChild(star);
+    }
+  </script>
 </body>
 </html>
