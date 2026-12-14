@@ -254,3 +254,32 @@ footer {
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .gallery img { height: 140px; }
 }
+/* ===== 技能標籤雲（B 版） ===== */
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.tag {
+  padding: 8px 20px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ffe0f0, #ffc4e1);
+  border: 2px solid #fff;
+  color: #d94f93;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, .25);
+  cursor: default;
+  transition: transform .3s, background .3s, color .3s;
+}
+.tag:hover {   /* hover 放大效果 */
+  transform: scale(1.15) rotate(-3deg);
+  background: linear-gradient(135deg, #ff8dc7, #ff5fa2);
+  color: #fff;
+}
+.size-l { font-size: 1.4rem; }
+.size-m { font-size: 1.1rem; }
+.size-s { font-size: .9rem; }
